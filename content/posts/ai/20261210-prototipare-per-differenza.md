@@ -1,7 +1,7 @@
 ---
 title: "Prototipare per differenza: il pattern che ti salva quando progetti con l'AI"
 description: "Un nove disegnato male mi ha insegnato la tecnica più utile del software design nell'era AI: congelare un riferimento, istanziare varianti e rendere visibile la differenza."
-date: 2026-12-11T09:00:00.000Z
+date: 2026-12-10T23:00:00.000Z
 tags: ["ai", "design", "prompting", "ingegneria-del-software"]
 authors: ["Francesco Bianco"]
 ---
